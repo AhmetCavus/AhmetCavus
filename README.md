@@ -20,6 +20,7 @@ Based in Duisburg, Germany · [yappai.de](https://yappai.de)
 
 | Project | Description |
 |---|---|
+| [AI Engineering Lab](https://github.com/AhmetCavus/ai-engineering-lab) | Practical AI engineering experiments, local inference benchmarks and lessons learned |
 | [assma](https://github.com/AhmetCavus/assma) | AI-powered project acquisition and experience matching |
 | [ellma](https://github.com/AhmetCavus/ellma) | Personal AI assistant for goal-oriented planning and execution |
 | [avvado](https://github.com/AhmetCavus/avvado) | AI-powered document processing and knowledge organization |
